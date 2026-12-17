@@ -87,7 +87,7 @@ export function Home() {
                target="_blank" rel="noreferrer">
               <Code2 size={17} /> GitHub <ArrowUpRight size={13} />
             </a>
-            <a href="https://www.linkedin.com/"
+            <a href="https://www.linkedin.com/in/abinandhan-loganathan-bb8315375/"
                target="_blank" rel="noreferrer">
               <Globe size={17} /> LinkedIn <ArrowUpRight size={13} />
             </a>
@@ -414,7 +414,7 @@ export function Contact() {
             I'm open to learning opportunities, internships and
             collaborations in technology and AI.
           </p>
-          <a href="mailto:your-email@example.com" className="primary-button">
+          <a href="mailto:your-abinandhanlgrade9a@gmail.com" className="primary-button">
             Send an Email <ArrowUpRight size={18} />
           </a>
         </motion.div>
@@ -426,16 +426,16 @@ export function Contact() {
             rel="noreferrer"
             className="glass-card contact-link"
           >
-            <Github size={23} />
+            <Code2 size={23} />
             <div>
               <strong>GitHub</strong>
               <p>Explore my code</p>
-            </div>
+            </div>n  
             <ExternalLink size={17} />
           </a>
 
           <a
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/abinandhan-l-grade-9a/"
             target="_blank"
             rel="noreferrer"
             className="glass-card contact-link"
@@ -448,7 +448,7 @@ export function Contact() {
             <ExternalLink size={17} />
           </a>
 
-          <a href="mailto:your-email@example.com" className="glass-card contact-link">
+          <a href="mailto:your-abinandhanlgrade9a@gmail.com" className="glass-card contact-link">
             <Mail size={23} />
             <div>
               <strong>Email</strong>
